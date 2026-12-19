@@ -24,7 +24,14 @@ Con **[similFranz](https://franz8787.github.io/similfranz/)** i vecchi iPad®, i
 
 ## 💻 eLearning
 
-In arrivo. · *Coming soon.*
+Strumenti **offline e gratuiti** per costruire corsi eLearning e video formativi sul proprio Mac, senza abbonamenti e senza mandare niente in rete.
+
+*Free, offline tools to build eLearning courses and training videos on your own Mac: no subscriptions, nothing sent to the cloud.*
+
+| Ti serve… · *You need…* | Parti da · *Start with* | Stato · *Status* |
+|---|---|---|
+| voci, toni, clonazione, suoni e musica per i tuoi video | [ilFranz Studio](https://github.com/Franz8787/ilFranz-Studio) · studio audio locale per Mac | 🔒 presto pubblico · *coming soon* |
+| un personaggio che parla sopra le slide, con domande e SCORM per Moodle | [Morphi](https://github.com/Franz8787/morphi) · editor nel browser | 🔒 presto pubblico · *coming soon* |
 
 ---
 
